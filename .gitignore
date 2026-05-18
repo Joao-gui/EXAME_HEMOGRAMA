@@ -1,4 +1,7 @@
-/.bundle
-/logs
+.bundle
+log/
+logs/
 *.log
-/report.html
+reports/
+screenshots/
+tmp/
