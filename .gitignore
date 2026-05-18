@@ -1,0 +1,4 @@
+/.bundle
+/logs
+*.log
+/report.html
